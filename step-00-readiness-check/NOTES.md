@@ -4,11 +4,11 @@
 | --- | --- | --- |
 | 1. The two AI apps | Yes | Nothing |
 | 2. Files, folders and zip files | Yes | Nothing |
-| 3. Keeping your work with GitHub Desktop | Not yet | Git – Install on Windows: https://git-scm.com/install/windows |
+| 3. Keeping your work with GitHub Desktop | Yes | Git – Install on Windows: https://git-scm.com/install/windows |
 | 4. Reading Markdown | Yes | Nothing |
 | 5. Spreadsheets | Yes | Nothing |
 | 6. Keeping data safe | Yes | Nothing |
-| 7. Working in a Claude project | Free route, no project | Nothing |
+| 7. Working in a Claude project | Free route, Claude Project created | Nothing |
 | Route chosen (free or professional) | Free | |
 
 ## What Claude can do
